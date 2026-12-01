@@ -1,0 +1,6 @@
+{
+  "name": "Structured Apartments & Terraces",
+  "description": "Premium, fully furnished shortlet apartments in Benin City, Edo State, Nigeria with 24/7 power, Wi-Fi, and security.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
